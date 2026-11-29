@@ -1,6 +1,6 @@
 # Estadísticas de mcp-pjud-cl
 
-Foto del 2026-11-28. **Generado, no editar a mano**: lo reescribe el flujo
+Foto del 2026-11-29. **Generado, no editar a mano**: lo reescribe el flujo
 `estadisticas` cada día, y cualquier cambio se pierde en la corrida siguiente.
 
 ## Cómo leer esto antes de leerlo
@@ -19,8 +19,8 @@ instalación documentada es `uvx --from git+https://…`, que clona: nunca toca 
 
 | Período | Vistas | Únicas | Clones | Únicos |
 |---|---|---|---|---|
-| Últimos 14 días | 185 | 25 | 801 | 214 |
-| Todo lo registrado, desde el 2026-08-17 | 1133 | 218 | 9345 | 2492 |
+| Últimos 14 días | 184 | 24 | 789 | 206 |
+| Todo lo registrado, desde el 2026-08-17 | 1133 | 218 | 9350 | 2495 |
 
 Las columnas de únicos NO se suman entre días: quien vuelve mañana cuenta de nuevo.
 Sirven para comparar un día contra otro, no para saber cuánta gente distinta hubo.
@@ -29,6 +29,7 @@ Sirven para comparar un día contra otro, no para saber cuánta gente distinta h
 
 | Foto | Estrellas | Forks | Suscriptores | Incidencias abiertas |
 |---|---|---|---|---|
+| 2026-11-29 | 2 | 1 | 0 | 4 |
 | 2026-11-28 | 2 | 1 | 0 | 4 |
 | 2026-11-27 | 2 | 1 | 0 | 4 |
 | 2026-11-26 | 2 | 1 | 0 | 4 |
@@ -225,7 +226,7 @@ construirla. Es la única parte de esto que no se puede recuperar mirando despu�
 
 ## De dónde llegan
 
-Acumulado de los catorce días hasta el 2026-11-28. GitHub no lo entrega por día, así
+Acumulado de los catorce días hasta el 2026-11-29. GitHub no lo entrega por día, así
 que restar dos fotos para inferirlo daría un número inventado.
 
 | Referente | Vistas | Únicas |
@@ -236,13 +237,13 @@ que restar dos fotos para inferirlo daría un número inventado.
 
 ## Qué miran
 
-Acumulado de los catorce días hasta el 2026-11-28. GitHub no lo entrega por día, así
+Acumulado de los catorce días hasta el 2026-11-29. GitHub no lo entrega por día, así
 que restar dos fotos para inferirlo daría un número inventado.
 
 | Ruta | Vistas | Únicas |
 |---|---|---|
 | `/notluquis/mcp-pjud-cl/pulls` | 49 | 1 |
-| `/notluquis/mcp-pjud-cl` | 36 | 19 |
+| `/notluquis/mcp-pjud-cl` | 35 | 18 |
 | `/notluquis/mcp-pjud-cl/issues` | 13 | 2 |
 | `/notluquis/mcp-pjud-cl/pull/269` | 7 | 1 |
 | `/notluquis/mcp-pjud-cl/issues/257` | 6 | 4 |
@@ -256,6 +257,7 @@ que restar dos fotos para inferirlo daría un número inventado.
 
 | Fecha | Vistas | Únicas | Clones | Únicos |
 |---|---|---|---|---|
+| 2026-11-28 | 0 | 0 | 5 | 3 |
 | 2026-11-27 | 8 | 3 | 4 | 3 |
 | 2026-11-26 | 0 | 0 | 17 | 11 |
 | 2026-11-25 | 9 | 3 | 11 | 7 |
