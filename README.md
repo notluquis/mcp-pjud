@@ -1,6 +1,6 @@
 # Estadísticas de mcp-pjud-cl
 
-Foto del 2026-11-29. **Generado, no editar a mano**: lo reescribe el flujo
+Foto del 2026-11-30. **Generado, no editar a mano**: lo reescribe el flujo
 `estadisticas` cada día, y cualquier cambio se pierde en la corrida siguiente.
 
 ## Cómo leer esto antes de leerlo
@@ -19,8 +19,8 @@ instalación documentada es `uvx --from git+https://…`, que clona: nunca toca 
 
 | Período | Vistas | Únicas | Clones | Únicos |
 |---|---|---|---|---|
-| Últimos 14 días | 184 | 24 | 789 | 206 |
-| Todo lo registrado, desde el 2026-08-17 | 1133 | 218 | 9350 | 2495 |
+| Últimos 14 días | 66 | 22 | 327 | 155 |
+| Todo lo registrado, desde el 2026-08-17 | 1133 | 218 | 9378 | 2509 |
 
 Las columnas de únicos NO se suman entre días: quien vuelve mañana cuenta de nuevo.
 Sirven para comparar un día contra otro, no para saber cuánta gente distinta hubo.
@@ -29,6 +29,7 @@ Sirven para comparar un día contra otro, no para saber cuánta gente distinta h
 
 | Foto | Estrellas | Forks | Suscriptores | Incidencias abiertas |
 |---|---|---|---|---|
+| 2026-11-30 | 2 | 1 | 0 | 4 |
 | 2026-11-29 | 2 | 1 | 0 | 4 |
 | 2026-11-28 | 2 | 1 | 0 | 4 |
 | 2026-11-27 | 2 | 1 | 0 | 4 |
@@ -226,37 +227,38 @@ construirla. Es la única parte de esto que no se puede recuperar mirando despu�
 
 ## De dónde llegan
 
-Acumulado de los catorce días hasta el 2026-11-29. GitHub no lo entrega por día, así
+Acumulado de los catorce días hasta el 2026-11-30. GitHub no lo entrega por día, así
 que restar dos fotos para inferirlo daría un número inventado.
 
 | Referente | Vistas | Únicas |
 |---|---|---|
-| `Google` | 13 | 9 |
+| `Google` | 11 | 8 |
 | `github.com` | 7 | 5 |
-| `mcp-pjud-cl.readthedocs.io` | 3 | 3 |
+| `mcp-pjud-cl.readthedocs.io` | 2 | 2 |
 
 ## Qué miran
 
-Acumulado de los catorce días hasta el 2026-11-29. GitHub no lo entrega por día, así
+Acumulado de los catorce días hasta el 2026-11-30. GitHub no lo entrega por día, así
 que restar dos fotos para inferirlo daría un número inventado.
 
 | Ruta | Vistas | Únicas |
 |---|---|---|
-| `/notluquis/mcp-pjud-cl/pulls` | 49 | 1 |
-| `/notluquis/mcp-pjud-cl` | 35 | 18 |
-| `/notluquis/mcp-pjud-cl/issues` | 13 | 2 |
-| `/notluquis/mcp-pjud-cl/pull/269` | 7 | 1 |
-| `/notluquis/mcp-pjud-cl/issues/257` | 6 | 4 |
-| `/notluquis/mcp-pjud-cl/pull/258` | 6 | 1 |
-| `/notluquis/mcp-pjud-cl/pull/243` | 5 | 1 |
-| `/notluquis/mcp-pjud-cl/pull/259` | 4 | 1 |
+| `/notluquis/mcp-pjud-cl` | 26 | 17 |
+| `/notluquis/mcp-pjud-cl/issues/257` | 5 | 4 |
+| `/notluquis/mcp-pjud-cl/pulls` | 5 | 1 |
 | `/notluquis/mcp-pjud-cl/blob/main/LICENSE.md` | 3 | 1 |
-| `/notluquis/mcp-pjud-cl/issues/248` | 3 | 1 |
+| `/notluquis/mcp-pjud-cl/issues` | 3 | 2 |
+| `/notluquis/mcp-pjud-cl/blob/main/AGENTS.md` | 2 | 2 |
+| `/notluquis/mcp-pjud-cl/network/dependencies` | 2 | 1 |
+| `/notluquis/mcp-pjud-cl/blob/main/src/mcp_pjud/client.py` | 1 | 1 |
+| `/notluquis/mcp-pjud-cl/commits` | 1 | 1 |
+| `/notluquis/mcp-pjud-cl/graphs/commit-activity` | 1 | 1 |
 
 ## La serie completa
 
 | Fecha | Vistas | Únicas | Clones | Únicos |
 |---|---|---|---|---|
+| 2026-11-29 | 0 | 0 | 28 | 14 |
 | 2026-11-28 | 0 | 0 | 5 | 3 |
 | 2026-11-27 | 8 | 3 | 4 | 3 |
 | 2026-11-26 | 0 | 0 | 17 | 11 |
